@@ -20,7 +20,7 @@
         
         <!-- Dependency versions; vulnerable versions remediated where selected -->
         <spring-boot.version>2.6.6</spring-boot.version>
-        <jackson.version>2.12.0</jackson.version>
+        <jackson.version>2.12.7.1</jackson.version>
         <log4j.version>2.17.2</log4j.version>
     </properties>
 
