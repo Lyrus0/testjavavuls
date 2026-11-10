@@ -20,18 +20,39 @@
         
         <!-- Dependency versions; vulnerable versions remediated where selected -->
         <spring-boot.version>2.6.6</spring-boot.version>
-        <jackson.version>2.12.7.1</jackson.version>
+        <jackson.version>2.18.11</jackson.version>
+        <h2.version>2.2.220</h2.version>
+        <snakeyaml.version>1.31</snakeyaml.version>
         <log4j.version>2.17.2</log4j.version>
     </properties>
 
     <dependencyManagement>
         <dependencies>
+            <!-- Align all Jackson artifacts on the remediated version (imported before the
+                 Spring Boot BOM so this managed version takes precedence). -->
+            <dependency>
+                <groupId>com.fasterxml.jackson</groupId>
+                <artifactId>jackson-bom</artifactId>
+                <version>${jackson.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
             <dependency>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-dependencies</artifactId>
                 <version>${spring-boot.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>com.h2database</groupId>
+                <artifactId>h2</artifactId>
+                <version>${h2.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.yaml</groupId>
+                <artifactId>snakeyaml</artifactId>
+                <version>${snakeyaml.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
@@ -80,19 +101,17 @@
             <version>3.2.2</version>
         </dependency>
         
-        <!-- H2 Database with vulnerabilities -->
+        <!-- H2 Database -->
         <dependency>
             <groupId>com.h2database</groupId>
             <artifactId>h2</artifactId>
-            <version>2.1.210</version>
             <scope>runtime</scope>
         </dependency>
         
-        <!-- Snakeyaml with vulnerabilities -->
+        <!-- Snakeyaml -->
         <dependency>
             <groupId>org.yaml</groupId>
             <artifactId>snakeyaml</artifactId>
-            <version>1.27</version>
         </dependency>
         
         <!-- Test dependencies -->
