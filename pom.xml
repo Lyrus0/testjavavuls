@@ -80,11 +80,11 @@
             <version>3.2.1</version>
         </dependency>
         
-        <!-- H2 Database with vulnerabilities -->
+        <!-- H2 Database (2.0.206 fixes GHSA-h376-j262-vhq6 / CVE-2021-42392) -->
         <dependency>
             <groupId>com.h2database</groupId>
             <artifactId>h2</artifactId>
-            <version>1.4.200</version>
+            <version>2.0.206</version>
             <scope>runtime</scope>
         </dependency>
         
