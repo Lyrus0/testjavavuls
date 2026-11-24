@@ -19,7 +19,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         
         <!-- Intentionally vulnerable versions for testing -->
-        <spring-boot.version>2.6.0</spring-boot.version>
+        <spring-boot.version>2.6.6</spring-boot.version>
         <jackson.version>2.12.0</jackson.version>
         <log4j.version>2.14.1</log4j.version>
     </properties>
@@ -84,7 +84,7 @@
         <dependency>
             <groupId>com.h2database</groupId>
             <artifactId>h2</artifactId>
-            <version>1.4.200</version>
+            <version>2.0.206</version>
             <scope>runtime</scope>
         </dependency>
         
