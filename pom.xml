@@ -19,7 +19,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         
         <!-- Intentionally vulnerable versions for testing -->
-        <spring-boot.version>2.6.0</spring-boot.version>
+        <spring-boot.version>2.6.6</spring-boot.version>
         <jackson.version>2.12.0</jackson.version>
         <!-- CVE-2021-45046: log4j-core must be >= 2.16.0 (2.17.1 is the fully patched 2.x release) -->
         <log4j.version>2.17.1</log4j.version>
